@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "photojourney-local"
+version = "0.1.0"
+description = "Local visual photo family explorer; read-only by design."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["Pillow>=10.4,<14"]
+license = "MIT"
+license-files = ["LICENSE"]
+
+[project.scripts]
+photojourney = "photojourney:main"
+
+[project.gui-scripts]
+photojourney-gui = "photojourney_gui:launch"
+
+[tool.setuptools]
+py-modules = ["photojourney", "photojourney_gui"]

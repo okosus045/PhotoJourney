@@ -91,13 +91,13 @@ def launch(initial=None):
     current_header.grid(row=0, column=0, sticky='w', pady=(0,8))
     keep_header = ttk.Label(right, text='SUGGESTED KEEP', style='Accent.TLabel', font=('Segoe UI', 10, 'bold'))
     keep_header.grid(row=0, column=1, sticky='w', pady=(0,8), padx=(8,0))
-    canvases = [tk.Canvas(right, background=PANEL, highlightthickness=0) for _ in range(2)]
+    canvases = [tk.Canvas(right, width=200, height=100, background=PANEL, highlightthickness=0) for _ in range(2)]
     for i, canvas in enumerate(canvases):
         canvas.grid(row=1, column=i, sticky='nsew', padx=((8,0) if i else (0,0)))
-    descriptions = [ttk.Label(right, text='Choose a photo', wraplength=320, justify='left') for _ in range(2)]
+    descriptions = [ttk.Label(right, text='Choose a photo', wraplength=260, justify='left') for _ in range(2)]
     for i, label in enumerate(descriptions):
         label.grid(row=2, column=i, sticky='new', pady=(10,0), padx=((8,0) if i else (0,0)))
-    ttk.Label(right, text='Suggested keep is based on resolution and metadata, not proven ancestry.\nReview the original files visually before making any decisions.', style='Muted.TLabel', justify='left').grid(row=3, column=0, columnspan=2, sticky='ew', pady=(12,0))
+    ttk.Label(right, text='Suggested keep is based on resolution and metadata, not proven ancestry.\nReview the original files visually before making any decisions.', style='Muted.TLabel', wraplength=480, justify='left').grid(row=3, column=0, columnspan=2, sticky='ew', pady=(12,0))
     footer = ttk.Frame(outer)
     footer.grid(row=4, column=0, sticky='ew', pady=(12,0))
     footer.columnconfigure(0, weight=1)

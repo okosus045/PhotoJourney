@@ -52,3 +52,5 @@ python -m unittest discover -s tests -v
 ```
 
 Expected demo: 5 scanned, 1 photo family, 4 members. No network access is used by tests or scanning. Windows and live GUI are not independently validated by the headless test suite. Open-source MIT; Pillow has a separate license.
+
+**Windows UI QA:** native Tk 9.0 window creation and hidden geometry checks passed after a layout adjustment (1254×575 → 921×575 natural requested size). Visible layout has not yet been inspected.
